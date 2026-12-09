@@ -1,0 +1,8 @@
+telethon>=1.36.0
+aiogram>=3.10.0
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1
+sentence-transformers>=3.0.0
+torch>=2.2.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
